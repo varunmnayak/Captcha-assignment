@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Captcha Form</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Login Form</h2>
+
+        <form id="myForm">
+           
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+
+            
+            <div id="captchaSection" class="hidden">
+                <div id="captchaText"></div>
+                <input type="text" id="captchaInput" placeholder="Enter captcha">
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>
